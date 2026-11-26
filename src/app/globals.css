@@ -267,6 +267,38 @@
   opacity: clamp(0, calc((var(--p) - 0.85) * 7), 1);
 }
 
+/* ---------- Koh-e-Cup 3D Landing Theme ---------- */
+.kc-landing {
+  --kc-green-deep: #0b2a22;
+  --kc-green-mid: #0f3d2e;
+  --kc-amber: #f2a43a;
+  --kc-cream: #f7f2e7;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  background-color: var(--kc-green-deep);
+  color: var(--kc-cream);
+}
+
+.kc-display {
+  font-family: var(--font-display), system-ui, sans-serif;
+}
+
+.kc-hero {
+  background: radial-gradient(
+    ellipse 85% 75% at 72% 45%,
+    #16533f 0%,
+    var(--kc-green-mid) 45%,
+    var(--kc-green-deep) 100%
+  );
+}
+
+.kc-hero-glow {
+  background: radial-gradient(
+    circle 420px at 72% 48%,
+    rgba(242, 164, 58, 0.18) 0%,
+    rgba(242, 164, 58, 0) 70%
+  );
+}
+
 /* ---------- Reduced motion: no pinning, show final state ---------- */
 @media (prefers-reduced-motion: reduce) {
   .story-track,
